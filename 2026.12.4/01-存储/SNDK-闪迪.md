@@ -37,6 +37,7 @@
 - 安全边际买入区：≤ 98 美元（合理区间下沿，−3.1%）；12-04 盘前已跌逾 5%，可能直接进入该区间。
 - 跟踪：① 月度 NAND 合约价/现货（TrendForce、DRAMeXchange）；② FQ2 毛利率与数据中心收入（FQ1 48.0 亿美元，环比 +61%）；③ Kioxia 与长江存储扩产节奏。
 - 数据缺口：拆股后官方摊薄股本（使用 StockAnalysis 11.4 亿股；交叉核对：SEC 10-Q 封面显示 2026-10-26 流通股 142,289,365 股（拆股前），×8 ≈ 11.38 亿股，与 11.4 亿一致，[SEC XBRL](https://data.sec.gov/api/xbrl/companyconcept/CIK0002023554/dei/EntityCommonStockSharesOutstanding.json)）；FY28 一致预期年份标签未确认；12-04 收盘价未取得。
+- 浏览器复核（2026-12-04 约 14:40–14:50 UTC，用户 Chrome）：[StockAnalysis 预测页](https://stockanalysis.com/stocks/sndk/forecast/) 12 月版本 25 位分析师，FY27（截至 2027 年 6 月）/FY28 EPS 28.40 / 35.48 美元（原 28.47 / 35.79），平均目标价 236 美元（高盛 12-03 250→180）。基准 FY27 EPS 25.05 美元为自下而上测算，不随一致预期变动（相当于新一致预期的 88.2%）；乐观情景随之变动不足 1 美元，未重算，目标价与评级不变。[统计页](https://stockanalysis.com/stocks/sndk/statistics/)：空头 533 万股，占流通股 0.47%；下次财报日页面未列。12-04 盘前幅度、12-04 收盘仍待收盘后再取。
 
 ---
 

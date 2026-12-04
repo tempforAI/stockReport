@@ -270,4 +270,4 @@ Astera Labs 是本板块增长最快的公司（Q3 2026 收入同比 +154%，Q4 
 | D&A、季度 FCF | [stockanalysis 季度现金流量表](https://stockanalysis.com/stocks/alab/financials/cash-flow-statement/?p=quarterly) | 截至 Q3 2026（12-04 补齐） |
 | 空头 802 万股（占流通股 5.10%）、机构持股 69.15% | [stockanalysis 统计页](https://stockanalysis.com/stocks/alab/statistics/) | 页面更新于 2026-11-08（12-04 补齐） |
 
-**未能取得的数据（12-04 更新）**：已补齐 D&A、卖方目标价、TD Cowen 实际评级。仍未取得：Q3 单季认股权证冲减金额（10-Q 未能打开）；12-03 最新的基本股本（仍用 11 月口径 1.7478 亿股）；公司在以太网 scale-up 中的具体产品计划（公司未回应）；Q4 财报的正式日期（截至 12-04 公司未公布，Trefis 预估约 02-09；本轮搜索额度用完，未能查到 2026 年同期日期）。
+**未能取得的数据（12-04 更新）**：已补齐 D&A、卖方目标价、TD Cowen 实际评级。仍未取得：Q3 单季认股权证冲减金额（10-Q 未能打开）；~~最新基本股本~~（12-04 浏览器复核 [stockanalysis 统计页](https://stockanalysis.com/stocks/alab/statistics/)：1.7478 亿股，与所用口径一致；上次财报日为 2026-11-03 盘后，下次未公布）；公司在以太网 scale-up 中的具体产品计划（公司未回应）；Q4 财报的正式日期（截至 12-04 公司未公布，Trefis 预估约 02-09；本轮搜索额度用完，未能查到 2026 年同期日期）。

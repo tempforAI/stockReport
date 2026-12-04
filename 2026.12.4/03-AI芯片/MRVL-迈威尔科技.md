@@ -65,7 +65,7 @@
 - 定位：AI 基础设施的“连接 + 定制计算”供应商。与博通同处定制 ASIC 赛道，但规模约为其 1/10，更依赖少数大项目，弹性与风险都更大。
 - 周期阶段：上行加速期。FY27 数据中心增长近 65%，FY28 预计 +100%。
 - 价值驱动：（1）新 XPU 项目量产时点；（2）光互连（scale-out 互连 FY27、FY28 各约翻倍，scale-up 光学 FY28 末超过 10 亿美元年化）；（3）以太网 scale-up 交换（管理层称领先客户已转向以太网，“专用 UALink 交换机已不再有市场”，FY28 收入明显超过 10 亿美元）；（4）毛利率（FY28 59%–60%）与营业费用纪律；（5）股本（FY28 摊薄约 9.22 亿股，交易完成后大幅增加）。
-- 竞争：博通（定制 ASIC 与交换）、英伟达（NVLink/光互连）、Credo、Astera 等互连厂商。另据 Yahoo Finance（11-19）报道，谷歌与迈威尔的定制芯片合作包含最高 122 亿美元的认股权证安排，细节未能从公司文件核实。
+- 竞争：博通（定制 ASIC 与交换）、英伟达（NVLink/光互连）、Credo、Astera 等互连厂商。另据 Yahoo Finance（11-19，TIKR 作者 Gian Estrada）报道，谷歌 7 月与迈威尔签定制芯片协议后获得最高 122 亿美元股票的认股权证，主要随采购量归属。12-04 复查：该文未引用任何公司文件；迈威尔 Q3 FY27 8-K 附件 99.1 未提认股权证或谷歌；仍属单一来源，需查迈威尔 Q2/Q3 FY27 10-Q 核实。
 
 ## 4. 最新财务数据摘要（单位：百万美元）
 | 项目 | Q3 FY27（至 2026-10-31） | 备注 |
@@ -193,8 +193,8 @@ DCF 每股价值（美元）：WACC × 终值增长率
 | FY28 目标、EPS 接近 9 美元、税率约 13%、长期目标 | 见第 2、4 节 | [Marvell 425 文件](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm)；[Motley Fool 电话会实录 12-02](https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/) | 12-02 |
 | 一致预期对比、盘后反应 | 37.4 亿/1.36；盘后一度 -4% | [TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262330324-marvell-earnings-report-q3-data-center-growth-q4-guidance-lumentum-deal-tradingkey) | |
 | Lumentum 交易条款 | 4.5 换 1、1,132 美元、约 1,150 亿美元、67/33、分手费 | [Marvell 新闻稿](https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity)；[Yahoo Finance 11-02](https://finance.yahoo.com/markets/stocks/article/marvell-to-purchase-lumentum-in-115-billion-deal-as-ai-124702761.html)；[Corp-Intl](https://corp-intl.com/news/marvell-lumentum-deal) | |
-| 谷歌合作认股权证 | 最高 122 亿美元 | [Yahoo Finance 11-19](https://finance.yahoo.com/markets/stocks/articles/broadcom-momentum-stock-wearing-value-113837763.html) | 二手报道，未经公司文件核实 |
+| 谷歌合作认股权证 | 最高 122 亿美元 | [Yahoo Finance 11-19](https://finance.yahoo.com/markets/stocks/articles/broadcom-momentum-stock-wearing-value-113837763.html) | 单一二手来源；12-04 复查 Q3 FY27 8-K 附件 99.1 未提及，待 10-Q 核实 |
 | 原始 β、卖方均值 | 2.33；292.58 | [stockanalysis](https://stockanalysis.com/stocks/mrvl/) | 11-27（财报前） |
 | 无风险利率 | 5.06%（原假设 4.25%） | [The Weekend Spread](https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026)（12-03 收盘 5.059%）；[H.15](https://www.federalreserve.gov/releases/h15/)、[FRED DGS10](https://fred.stlouisfed.org/series/dgs10)（12-01 为 5.06%，12-02 为 5.07%） | 12-03 官方值截至 12-04 未发布 |
 | 估值模型 | 统一口径 | `04-AI网络与高速互联/MRVL-迈威尔科技.md` | 两个文件夹数字一致 |
-| 财报后 FY28 一致预期 EPS、Q4 FY26 单季资本开支 | — | 未能取得；FY28 EPS 为自估 8.30 美元 | |
+| 财报后 FY28 一致预期 EPS、Q4 FY26 单季资本开支 | — | 仍未取得（WebSearch 额度用尽；需浏览器）；FY28 EPS 8.30 美元为统一口径【无来源估算】（方法见第 6 节）。已核实：Q3 FY27 资本开支 1.815 亿、FY27 前三季 4.639 亿美元（[8-K 附件 99.1](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm)） | |

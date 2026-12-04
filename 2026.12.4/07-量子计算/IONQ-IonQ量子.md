@@ -32,7 +32,7 @@
 **五、操作提示与跟踪要点**
 - 具备安全边际的价格：≤18 美元（合理区间下沿，约对应 8% 赢家概率），或基本面触发上调条件后的 ≤23 美元。
 - 未来 1–2 个季度跟踪：① Q4 收入是否落在 1.865–1.965 亿美元隐含区间、Q4 调整后 EBITDA 是否约 -1.27 亿美元；② 2027 年收入与 EBITDA 指引；③ 股本变化（股权激励、Elisity 业绩对赌最多 427 万股、新并购）。
-- 数据缺口：12-04 盘中/收盘价未能取得（TipRanks 报道 12-04 盘前回落，无具体价格）；2028 年及以后一致预期未能取得（付费墙）；期权/RSU 未行权总数未能取得。
+- 数据缺口（12-04 补查后）：12-04 收盘价写作时不存在（按口径不使用）；2028 年及以后一致预期确认在付费墙后（[stockanalysis 预测页](https://stockanalysis.com/stocks/ionq/forecast/) 公开部分只有 2026E 收入 4.656 亿/EPS -1.26（11 位分析师）与 2027E 收入 8.27 亿/EPS -1.29，2028 年标注“Pro/Upgrade”，页面更新 2026-11-06）；期权/RSU 未行权总数仍未取得（[10-Q](https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449829/ionq-20260930.htm) 网页抓取在股权激励附注前被截断）。已补：前 CFO Form 144 为 7,086 股、约 18.6 万美元（[StockTitan 转载](https://www.stocktitan.net/sec-filings/IONQ/144-ion-q-inc-sec-filing-ba5ff99a40cf.html)，2026-12-01）；3 亿美元增发传闻查无发行文件（详见 01/02 报告）；空头 5,063 万股、占流通股 11.79%（[stockanalysis](https://stockanalysis.com/stocks/ionq/statistics/)，页面更新 2026-11-23）。
 
 ---
 
@@ -97,7 +97,7 @@
 | 预融资认股权证 | 2,950 万份（行权价 0.0001，视同普通股）→ 合计 4.942 亿股 | 8-K |
 | 价外认股权证 | 1 亿份 Series C（行权价 69.46，7 年）；3,604 万份（行权价 99.88，2025-07 发行，7 年） | 8-K / 2025-07 定价公告 |
 
-**估算净现金（本报告估值口径）**：16.624 + 19.900 − 1.70（Q4 估算净消耗：调整后 EBITDA 约 -1.27 亿 + 资本开支与营运资本，部分被利息收入抵消；为本报告估算）− 0.656 = **34.17 亿美元，约每股 6.91 美元**。
+**估算净现金（本报告估值口径，【无来源估算】：Q4 消耗 1.70 亿为本报告按 Q4 管理层 EBITDA 预计推算，非公司披露）**：16.624 + 19.900 − 1.70（Q4 估算净消耗：调整后 EBITDA 约 -1.27 亿 + 资本开支与营运资本，部分被利息收入抵消；为本报告估算）− 0.656 = **34.17 亿美元，约每股 6.91 美元**。
 
 **财务质量判断**：
 - 利润质量低：GAAP 利润被认股权证公允价值变动大幅扭曲（Q3 +8.96 亿、全年方向随股价波动），必须看调整后 EBITDA 与现金流。
@@ -169,7 +169,7 @@
 | IonQ | 137.0 | 36.0x | 26.9x | 16.6x | 含约 40% 低毛利代工收入 |
 | Rigetti | 36.3 | 282.9x | 179.5x | 83.4x | 2026E 收入约 0.2 亿 |
 | D-Wave | 35.8 | 271.4x | 95.8x | 47.0x | 2026E 收入约 0.374 亿 |
-| Quantinuum（QNT） | 约 74.7 | — | 约 230x | 未能取得 | **价格为 2026-11-13 收盘 35.40 美元，非最新**；2026 收入指引 3,100–3,400 万美元 |
+| Quantinuum（QNT） | 约 129.9 | — | 约 400x（指引中值 3,250 万）；约 395x（一致预期 3,290 万） | 未取得（付费墙） | **12-04 补查更新为 12-03 收盘 56.15 美元**（[FinancialContent 行情](https://markets.financialcontent.com/concordmonitor/quote?Symbol=nq%3Aqnt) 12-03 4:00 PM，与 Motley Fool 一致）；总股本 265,816,057 股（[10-Q 封面](https://www.sec.gov/Archives/edgar/data/0002110105/000162828026072454/qnt-20260930.htm)，截至 11-09）；9/30 现金 19.36 亿、无借款；市值 149.3 亿、EV 为本报告计算；2026 收入指引 3,100–3,400 万，一致预期 3,290 万（[stockanalysis](https://stockanalysis.com/stocks/qnt/forecast/)，11-12） |
 
 IonQ 是板块内 EV/Sales 最低的公司，但不能据此认为“便宜”：若剔除 SkyWater（按 15 亿美元估值），量子业务隐含 EV 约 122 亿美元，对应 2026E 量子收入 3.0 亿美元约 41x、2027E 基准 4.2 亿美元约 29x。以 13% 折现 5 年、退出 7x 计算，要使量子业务 2031 年 EV 达到约 225 亿美元（122 亿 × 1.13^5，未计中间烧钱），需要 2031 年量子收入约 32 亿美元，接近我们的“赢家”路径（40 亿）。
 
@@ -266,7 +266,9 @@ IonQ 是板块内 EV/Sales 最低的公司，但不能据此认为“便宜”�
 | 收盘价、涨幅、成交量 | 34.64 美元，+20.32%，7,730 万股 | [Yahoo Finance / Motley Fool “Stock Market Today, Dec. 3”](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-222937651.html)；[StockTitan 12-03 市场综述](https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026) | 2026-12-03 收盘 |
 | 前收盘价 | 28.79 美元 | [FinanceFeeds](https://financefeeds.com/ionq-stock-surges-nearly-18-as-nsa-encryption-warning-lifts-quantum-shares/) | 2026-12-02 收盘 |
 | 12-04 盘前回落 | 无具体价格 | [TipRanks](https://www.tipranks.com/news/why-are-quantum-computing-stocks-ionq-rgti-qnt-and-qbts-falling-today-after-a-5-day-rally) | 2026-12-04 |
-| NSA 建议内容 | 12-02 发布，NSA/CISA/ONCD 联合声明称“非即时广泛威胁” | FinanceFeeds、StockTitan（同上） | 2026-12-02/03 |
+| NSA 建议内容 | 12-02 发布，NSA/CISA/ONCD 联合声明称“非即时广泛威胁”；原文无截止日期、未涉及量子硬件采购 | [NSA 新闻稿原文](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)；[联合声明原文](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/)（12-04 补查打开） | 2026-12-02 |
+| 前 CFO Form 144 | 7,086 股，约 186,078 美元，预计出售日 12-01 | [StockTitan 转载 SEC Form 144](https://www.stocktitan.net/sec-filings/IONQ/144-ion-q-inc-sec-filing-ba5ff99a40cf.html) | 2026-12-01 |
+| 空头 | 5,063 万股，占流通股 11.79%，回补 2.28 天 | [stockanalysis 统计页](https://stockanalysis.com/stocks/ionq/statistics/) | 页面更新 2026-11-23 |
 | Q3 财务、指引 | 见第四节 | [IonQ Q3 新闻稿（Yahoo 转载）](https://uk.finance.yahoo.com/news/ionq-announces-record-3q26-revenues-210500840.html)；[sec-api 10-Q 分析](https://sec-api.io/insights/ionq-ionq-q3-2026-earnings-revenue-173-8m-after-skywater-12-acquisitions-and-a-1-17bn-backlog-sec-filing-analysis)；[BigGo 电话会要点](https://finance.biggo.com/news/US_IONQ_2026-11-05) | 2026-11-05，季度截至 2026-09-30 |
 | 资产负债表、现金流、SBC、股本 | 见第四节 | [IonQ 10-Q（SEC）](https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449829/ionq-20260930.htm) | 2026-09-30；封面股本 2026-10-28 |
 | Elisity 发行股数 | 32,233,274 股 + 最多 4,265,934 股对赌 | [IonQ 8-K（SEC）](https://www.sec.gov/Archives/edgar/data/1824920/000119312526449779/ionq-20261103.htm) | 2026-11-03 |
@@ -278,10 +280,10 @@ IonQ 是板块内 EV/Sales 最低的公司，但不能据此认为“便宜”�
 | B. Riley 目标价 | 70 美元 | [24/7 Wall St.](https://247wallst.com/investing/2026/11/26/ionq-lost-25-of-its-value-over-one-month-near-200-gains-to-materialize-according-to-this-wall-street-pro/) | 2026-11-26 |
 | Beta、TTM 收入 | 3.41；3.804 亿美元 | [stockanalysis](https://stockanalysis.com/stocks/ionq/) | 2026-11-27 页面 |
 | 10 年期美债、加息概率 | 5.056%；25bp 加息概率 91.5% | [Khanlist 转述 CNBC/CME](https://khanlist.com/story/us-treasury-yields-fall-as-10-year-stays-above-5-ahead-of-c4f87d03) | 2026-12-03 |
-| Quantinuum 可比数据 | 收盘 35.40、市值 94.1 亿、现金 19.4 亿、FY26 指引 3,100–3,400 万 | [stockanalysis QNT](https://stockanalysis.com/stocks/qnt/)；[Quantum Computing Report](https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/) | **价格为 2026-11-13，非最新** |
+| Quantinuum 可比数据 | 12-03 收盘 56.15；总股本 265,816,057；现金 19.36 亿；FY26 指引 3,100–3,400 万 | [FinancialContent](https://markets.financialcontent.com/concordmonitor/quote?Symbol=nq%3Aqnt)；[QNT 10-Q](https://www.sec.gov/Archives/edgar/data/0002110105/000162828026072454/qnt-20260930.htm)；[Quantum Computing Report](https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/) | 2026-12-03 收盘；股本截至 11-09（12-04 补查） |
 
 **口径说明**：
-- 估算项（本报告自算，非公司披露）：Q4 现金消耗 1.70 亿美元、年末净现金 34.17 亿美元、2027–2031 SBC、各情景收入与利润率、SkyWater 分部估值。
+- 【无来源估算】估算项（本报告自算，非公司披露）：Q4 现金消耗 1.70 亿美元、年末净现金 34.17 亿美元、2027–2031 SBC、各情景收入与利润率、SkyWater 分部估值。
 - EV = 市值（4.942 亿股 × 34.64）− 估算净现金；未计价外认股权证与未归属 RSU/期权（未能取得其总数）。
 - 模型计算由 python3 完成，结果四舍五入至 0.01 美元。
-- 未能取得：12-04 收盘价；2028 年及以后一致预期；期权/RSU 未行权总数；IonQ 2026Q4 实际现金余额。
+- 未能取得（12-04 补查后）：12-04 收盘价（写作时不存在）；2028 年及以后一致预期（stockanalysis 付费墙）；期权/RSU 未行权总数（10-Q 附注网页抓取被截断，需浏览器）；IonQ 2026Q4 实际现金余额（2027-02 财报才披露）。

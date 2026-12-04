@@ -33,7 +33,7 @@
 **五、操作提示与跟踪要点**
 - 具备安全边际的价格：≤3.7 美元（目前不存在）；持有者可利用题材反弹减仓，不建议做空。
 - 未来 1–2 个季度跟踪：① Q4 收入（FAU 确认）与 2027 年订单；② 商务部 CHIPS 首笔 5,355 万美元到账及后续里程碑；③ 股本变化（ATM）。
-- 数据缺口：12-04 价格未能取得；D-Wave 未给出正式收入指引；2028 年及以后一致预期未能取得；10-Q 封面最新股本未直接取得（采用 stockanalysis 3.8006 亿股，与已披露数据交叉核对一致）。
+- 数据缺口（12-04 补查后）：12-04 收盘价写作时不存在；D-Wave 未给出正式收入指引；2028 年及以后一致预期确认在付费墙后（stockanalysis 2027、2028 年均锁定）。**已补**：[10-Q 封面](https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000186/qbts-20260930.htm) 显示截至 2026-11-13 普通股 376,886,897 股 + 可交换股 3,176,096 股 = 380,062,993 股，与本报告采用的 3.8006 亿股一致；10-Q 同时写明截至 9/30 商务部 CHIPS 资金“had not received any draws”（未收到任何拨款）。空头占流通股 19.59%（[stockanalysis](https://stockanalysis.com/stocks/qbts/statistics/)，页面更新 10-27，偏旧）。
 
 ---
 
@@ -98,7 +98,7 @@
 | 股本 | 3.8006 亿股（stockanalysis）；交叉核对：8/5 普通股 3.6926 亿 + 可交换股 318 万 + 商务部 710 万 ≈ 3.795 亿；Q3 加权 3.741 亿 | stockanalysis / sec-api |
 | 认股权证 | 无（剩余 270,820 份已于 2025-11-19 赎回） | sec-api |
 
-**估值口径净现金**：5.034 亿 − 0.40 亿（Q4 估算烧钱，参考 Q3 FCF -4,300 万）+ 0.5355 亿（CHIPS 首笔，9/30 尚未收取，视为应收）− 0.420 亿（借款）= **4.750 亿美元**（约每股 1.25 美元；EV 计算用 9/30 口径 4.614 亿）。
+**估值口径净现金**：5.034 亿 − 0.40 亿（Q4 估算烧钱，参考 Q3 FCF -4,300 万）+ 0.5355 亿（CHIPS 首笔，9/30 尚未收取——10-Q 原文确认未收到任何拨款；视为应收为本报告【无来源估算】假设）− 0.420 亿（借款）= **4.750 亿美元**（约每股 1.25 美元；EV 计算用 9/30 口径 4.614 亿）。
 
 **财务质量判断**：
 - 收入质量：经常性部分（QCaaS 约 900 万美元/年）很小，大部分收入来自一次性系统和服务，季度间可大起大落。
@@ -160,7 +160,7 @@
 
 **3）长周期 DCF**（2027–2036，16% 折现，永续增长 4%，长期 FCF 利润率 25%，不扣 SBC）：基准情景约 1.8 美元/股，与 2.20 美元一致。
 
-**4）卖方对比**：一致目标价均值 23.72 美元（17 位分析师，stockanalysis，数据 2026-11-12），区间 10.88–35 美元；24/7 Wall St. 2026-12-04 观点文章建议在 11.50 美元附近卖出，理由是费用增速远超收入。
+**4）卖方对比**：一致目标价均值 23.72 美元（17 位分析师，stockanalysis，数据 2026-11-12），区间 10.88–35 美元；24/7 Wall St. 2026-12-04 观点文章建议在 11.50 美元附近卖出，理由是费用增速远超收入。12-04 补查：12-01～12-04 在可访问页面（stockanalysis 评级页缓存停留在 9-21、TipRanks 12-04 文章未报道评级动作）中未见新的评级或目标价调整；TipRanks 12-04 显示 QBTS 共识“强烈买入”、均值目标对应上行 149.5%。
 
 **5）历史区间**：52 周区间 6.08–32.39 美元；11-20 收盘 6.52 美元、11-25 低点约 6.17 美元；年初至今约 -59%。
 
@@ -244,6 +244,7 @@
 |---|---|---|---|
 | 收盘价、涨幅、成交量、52 周区间 | 10.64 美元，+13.43%，5,740 万股；6.08–32.39 | [Motley Fool 12-03](https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-d-wave-quantum-jumps-13-after-nsa-cybersecurity-warning-lifts-quantum-stocks/)；[Yahoo 12-03 综述](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-222937651.html) | 2026-12-03 收盘 |
 | 12-02 收盘、股本、beta | 9.38 美元（+6.59%）；3.8006 亿股；2.34 | [stockanalysis QBTS](https://stockanalysis.com/stocks/qbts/) | 2026-12-02 |
+| 10-Q 封面股本（12-04 补查） | 376,886,897 普通股 + 3,176,096 可交换股 | [D-Wave 10-Q（SEC）](https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000186/qbts-20260930.htm) | 截至 2026-11-13 |
 | Q3 财务、订单、现金、借款 | 见第四节 | [D-Wave IR 新闻稿](https://ir.dwavequantum.com/news/news-details/2026/D-Wave-Reports-Third-Quarter-2026-Results/default.aspx)；[Quantum Computing Report](https://quantumcomputingreport.com/d-wave-reports-q3-2026-results-revenue-up-21-yoy-rpo-surges-1221-to-38-3m-and-finalizes-100m-chips-act-agreement/) | 2026-11-10，季度截至 2026-09-30 |
 | 资产负债表、SBC | 权益 10.373 亿；Q3 SBC 1,070 万 | [Morningstar 转载新闻稿](https://morningstar.com/news/business-wire/20261110935432/d-wave-reports-third-quarter-2026-results) | 2026-09-30 |
 | 股本交叉核对、FCF、借款结构、投资者日目标、门模型路线图、CFO 变动 | 见正文 | [sec-api 10-Q 分析](https://sec-api.io/insights/d-wave-quantum-qbts-q3-2026-earnings-9m-bookings-37-4m-611-38-3m-backlog-503-4m-cash-and-securities-and-a-q3-operating-loss-of-53-5m-sec-filing-analysis) | 2026-11-11 |
@@ -255,4 +256,4 @@
 | 技术位 | 阻力 11.5–12、11 月高点 11.83；11-25 低点 6.17 | [Finexus](https://api.finexus.net/api/news/earnings/132650/html) | 2026-12-03 |
 | 10 年期美债、加息概率 | 5.056%；91.5% | [Khanlist](https://khanlist.com/story/us-treasury-yields-fall-as-10-year-stays-above-5-ahead-of-c4f87d03) | 2026-12-03 |
 
-**口径说明**：Q4 烧钱 4,000 万美元、CHIPS 首笔视为应收、各情景收入/利润率、SBC 预测为本报告估算；计算由 python3 完成。未能取得：12-04 价格；10-Q 封面最新股本原文；2028 年后一致预期；公司正式收入指引（公司未提供）。
+**口径说明**：Q4 烧钱 4,000 万美元、CHIPS 首笔视为应收、各情景收入/利润率、SBC 预测为本报告【无来源估算】；计算由 python3 完成。未能取得（12-04 补查后）：12-04 价格（写作时不存在）；2028 年后一致预期（付费墙）；公司正式收入指引（公司未提供）。10-Q 封面股本已补齐。

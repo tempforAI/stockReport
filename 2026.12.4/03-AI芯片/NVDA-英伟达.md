@@ -28,7 +28,7 @@
 - 第二大风险：客户融资担保约 1,180 亿美元（其中 1,050 亿美元对应单一数据中心园区），一旦客户违约将直接冲击利润表。
 - 估值脆弱点：DCF 对 WACC 与终值增长最敏感（WACC 10.81%–12.81% 对应 124–153 美元）。
 - 结论失效条件：若出现财务重述、重大罚款或新加坡渠道被切断，使 FY28 一致预期 EPS 跌破 13 美元，基准目标价下调至约 120 美元、评级降为“持有”；若调查结案且 FY28 EPS 上修至 17 美元以上，基准目标价上调至约 200 美元（两者均按基准目标价降幅近似换算，原为 125/210 美元）。
-- 操作提示：138 美元以下（约 8.5 倍 FY28 EPS，即基准上行 ≥20% 的买入区）具备更好安全边际；未来 1–2 个季度跟踪：调查进展（SEC、加州、国会）、Q4 FY27 收入是否达到 1,300 亿美元、毛利率能否守住 71%–72%。数据缺口：Q4 FY26 单季利润与现金流未单独取得（TTM 数据为推算）；NVDA β 未取得（采用假设值）。
+- 操作提示：138 美元以下（约 8.5 倍 FY28 EPS，即基准上行 ≥20% 的买入区）具备更好安全边际；未来 1–2 个季度跟踪：调查进展（SEC、加州、国会）、Q4 FY27 收入是否达到 1,300 亿美元、毛利率能否守住 71%–72%。数据缺口：Q4 FY26 单季利润与现金流未单独取得（TTM 数据为推算）；NVDA β 1.35 为【无来源估算】（原报告设定的正常化值，不是任何数据源的数字）；12-04 查到 [StockAnalysis](https://stockanalysis.com/stocks/nvda/statistics/) 5 年 β 为 2.25（11-29 更新）。为保持方法一致，本报告不改用实测 β；若改用，股权成本约 16.3%（5.06% + 2.25 × 5.0%），DCF 会明显低于敏感性表下限。另：11-17 电话会 Kress 称主要前沿实验室约占今年数据中心收入 15%（[Nasdaq 实录](https://www.nasdaq.com/articles/nvidia-nvda-q3-2027-earnings-call-transcript)，已核实）。
 
 ---
 
@@ -101,7 +101,7 @@ TTM 推算（Q4 FY26 单季数据未直接取得，用年度减 9 个月推算�
 | FY29 / FY30 / FY31 / FY32 增速 | +12% / +2% / -3% / +4% | 假设 AI 资本开支 2028 年后进入平台期并出现一次消化；不机械外推 |
 | FCF 利润率 | 40% → 39% → 38% → 37% → 37% | 9M FY27 FCF/收入 38.7%；毛利率指引已从 75% 降到 71%–72%，竞争加剧下逐步回落 |
 | 税率 | 已含于 FCF 利润率；公司 FY27 指引 16%–18% | 公司指引 |
-| WACC | 11.81%（原 11.0%） | 无风险利率 5.06%（12-03 收盘 10 年期美债 5.059%；H.15/FRED 12-01 为 5.06%；原假设 4.25%）+ β 1.35（假设，NVDA β 未取得）× 股权风险溢价 5.0%；债务占比约 1%，可忽略 |
+| WACC | 11.81%（原 11.0%） | 无风险利率 5.06%（12-03 收盘 10 年期美债 5.059%；H.15/FRED 12-01 为 5.06%；原假设 4.25%）+ β 1.35（【无来源估算】正常化假设；StockAnalysis 5 年 β 为 2.25）× 股权风险溢价 5.0%；债务占比约 1%，可忽略 |
 | 终值增长率 | 3.0% | 长期名义 GDP 附近 |
 | 净现金 | 654 亿美元 | 现金及有价证券 977.31 亿 − 债务 323.71 亿（有价股权按账面计入，存在波动） |
 | 摊薄股数 | 241.86 亿股 | Q3 加权摊薄股数 |
@@ -158,7 +158,7 @@ DCF 每股价值（美元）：WACC × 终值增长率
 - 结论：目标倍数（即法律/治理折价）与 WACC 是影响最大的变量；最脆弱的假设是“FY30 之后收入不坍塌”。
 
 ## 11. 风险因素
-- 短期（已部分反映）：参议院与众议院调查（12-01、12-03 已作证）；12-17 商务部长卢特尼克出席参议院委员会（Trefis 12-04）；11-19 起对新加坡等五国先进芯片实施许可要求（Trefis）；周内期权与情绪波动。
+- 短期（已部分反映）：参议院与众议院调查（12-01、12-03 已作证）；12-17 商务部长卢特尼克出席参议院委员会（Trefis 12-04；委员会 12-03 已授权若其不出席即传唤，The Weekend Spread；是否出席须待 12-17）；11-19 起对新加坡等五国先进芯片实施许可要求（Trefis）；周内期权与情绪波动。
 - 短期（未充分反映）：SEC 执法部门正审查潜在会计问题（Reuters，经 Motley Fool 11-20 转述），焦点可能涉及地区收入披露口径由“开票地”改为“客户总部所在地”以及新加坡收入（FY26 新加坡子公司外部收入约 1,040 亿美元、约占 48%，BigGo 引述）；加州总检察长 11-19 发出传票；司法部审查 129 亿美元收购 Hugging Face。
 - 长期：客户融资担保 1,180 亿美元的信用风险；AI 实验室盈利能力（OpenAI 2026 年 Q3 调整后经营亏损 109 亿美元，WSJ 经 Yahoo 引述）；ASIC 替代（博通 2027 年 AI 收入目标约 1,150 亿美元）；毛利率由 75% 下行。
 - 已被股价反映的：增长放缓（9 倍远期 P/E）、中国收入归零（指引已不含中国数据中心计算收入）。尚未充分反映的：若 SEC 认定披露或收入确认问题，可能带来估值体系层面的折价扩大。
@@ -185,4 +185,4 @@ DCF 每股价值（美元）：WACC × 终值增长率
 | 卖方目标价与评级分布 | 246.67 | [24/7 Wall St. 11-24](https://247wallst.com/investing/2026/11/24/30-analysts-have-weighed-in-on-nvidia-heres-what-their-price-targets-reveal/) | |
 | 担保、SEC 调查、CEO 事件 | 1,180 亿担保等 | [Motley Fool 11-20](https://www.fool.com/investing/2026/11/20/nvidia-stock-plunge-wipes-out-nearly-usd500-billion-in-one-day-as-sec-reportedly-probes-its-accounting/)；[Forbes 12-03 时间线](https://www.forbes.com/sites/alisondurkee/2026/12/03/jensen-huang-returns-timeline-of-the-nvidia-scandal-as-he-testifies-to-senate-today/) | |
 | 听证、市场背景 | 12-01/12-02/12-03 | [piqmarkets](https://piqmarkets.com/story/nvidia-shares-fall-0-8-as-senate-questions-huang-on-chip-exports)（页面声明为 AI 生成，仅作交叉参考） | |
-| 无风险利率、β | 5.06%（原假设 4.25%）、1.35 | 无风险利率：[The Weekend Spread](https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026)（12-03 收盘 5.059%）、[H.15](https://www.federalreserve.gov/releases/h15/)、[FRED DGS10](https://fred.stlouisfed.org/series/dgs10)（12-01 为 5.06%、12-02 为 5.07%）；β 仍为假设值 | 敏感性表覆盖 10.81%–12.81% WACC |
+| 无风险利率、β | 5.06%（原假设 4.25%）、1.35 | 无风险利率：[The Weekend Spread](https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026)（12-03 收盘 5.059%）、[H.15](https://www.federalreserve.gov/releases/h15/)、[FRED DGS10](https://fred.stlouisfed.org/series/dgs10)（12-01 为 5.06%、12-02 为 5.07%）；β 1.35 为【无来源估算】，[StockAnalysis](https://stockanalysis.com/stocks/nvda/statistics/) 5 年 β 2.25（11-29 更新）作对照 | 敏感性表覆盖 10.81%–12.81% WACC |

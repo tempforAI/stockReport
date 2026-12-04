@@ -36,7 +36,8 @@
 **六、操作提示与跟踪要点**
 - 买入条件：股价回到 215 美元（合理区间下沿）以下；或 Zscaler 交易审批顺利且 FY28 指引高于一致预期。
 - 跟踪：① 季度净新增 ARR（Q4 指引 4.52–4.56 亿）；② S-4 提交、Zscaler 股东投票与 HSR 进度；③ SBC 占收入比例（9 个月约 23%）。
-- 数据缺口：12-04 价格按口径不使用；FY29 非 GAAP EPS 一致预期仍未取得（需浏览器查 Yahoo/StockAnalysis）。12-04 已补：11-27 收盘 217.20 美元；空头 2,263 万股（流通 2.23%，StockAnalysis 11-27）；12-18 到期期权 IV 66.5%（Unusual Whales）；S-4 尚未提交、HSR 无公开进展（CrowdStrike 交易专页）。
+- 12-04 浏览器复核（用户 Chrome，[StockAnalysis 预测页](https://stockanalysis.com/stocks/crwd/forecast/)，美东 9:40）：Q3 财报后 FY28 非 GAAP EPS 一致预期 **1.66 美元**（FY27E 1.28，FY28E 收入 75.3 亿），平均目标价 250.83 美元（49 家，“买入”）；KeyBanc 12-04 目标价 265→290。本报告推算的 FY28 EPS 1.63 比一致预期低 1.8%，只用于 P/E 展示，不进入目标价；FY29 一致预期在该页为付费内容，仍未取得。估值与评级不变。
+- 数据缺口：12-04 价格按口径不使用；FY29 非 GAAP EPS 一致预期仍未取得（StockAnalysis 为付费内容）。12-04 已补：11-27 收盘 217.20 美元；空头 2,263 万股（流通 2.23%，StockAnalysis 11-27）；12-18 到期期权 IV 66.5%（Unusual Whales）；S-4 尚未提交、HSR 无公开进展（CrowdStrike 交易专页）。
 
 ---
 

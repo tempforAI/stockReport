@@ -13,7 +13,7 @@
 Credo 的收入在翻倍（Q2 FY27 同比 +101.5%），股价却比 6 月高点 308.67 美元低 63%，113.55 美元对应 FY28E EPS（自估）只有 15.0 倍，已经很便宜。但单一客户占收入 51%（据 Rosenblatt，该客户为 SpaceX），毛利率指引也在下滑。我们的基准价值 121.7 美元，只比现价高 7.2%，评级持有。它是本板块弹性最大（乐观情景 +51.9%）、同时也最难判断的一只。
 
 **二、核心判断**
-1. 便宜是事实：TTM 非 GAAP 市盈率 23.7 倍，FY28E 15.0 倍；按 TIKR 引用的 FY28 一致预期 EPS 9.71 美元算，仅 11.7 倍。
+1. 便宜是事实：TTM 非 GAAP 市盈率 23.7 倍，FY28E 15.0 倍；按财报后 FY28 一致预期 EPS 9.92 美元（stockanalysis，12-03 更新；财报前 TIKR 口径为 9.71 美元）算，仅 11.4 倍。
 2. 便宜有原因：最大客户占收入 51%（一年前为 16%），占应收账款 55%；Q3 非 GAAP 毛利率指引 65%~67%，低于 Q2 的 67.6%；股权激励占收入 19%，GAAP 营业利润率只有 26.7%。
 3. 估值结果：DCF（WACC 12.8%，含 1% 客户集中溢价）100.3 美元，18 倍 FY28E 市盈率法 136.0 美元，加权 121.7 美元。
 4. 分布很宽：乐观 172.5 美元，悲观 64.7 美元，概率加权 117.3 美元（+3.3%）。风险收益大致对称，不值得重仓。
@@ -27,18 +27,18 @@ Credo 的收入在翻倍（Q2 FY27 同比 +101.5%），股价却比 6 月高点 
 **四、要点**
 【CRDO｜Credo Technology】持有｜合理｜基准目标价 121.7 美元（合理区间 106.1–137.6），较现价 +7.2%
 - 核心逻辑：40% DCF（100.3 美元）加 60% 市盈率法（18 倍 × FY28E EPS 7.56 = 136.0 美元）。自估 EPS 比一致预期低约 22%，用来扣除客户集中的风险。
-- 关键假设：FY27E 收入 24.5 亿美元、FY28E 35.5 亿美元（+45%，低于 Trefis 引用的一致预期 39 亿美元）；FY28 非 GAAP 营业利润率 49%；WACC 12.8%；目标市盈率 18 倍。
-- 最重要催化：约 2027-03-01 发布的 Q3 FY27 财报（Trefis 预估日期）。看收入能否达到 6.45–6.55 亿美元的指引、毛利率能否守住 65%，以及第三家客户占比能否超过 10%。另一个催化是 1.6T 产品从 FY27 末开始的放量。
+- 关键假设：FY27E 收入 24.5 亿美元、FY28E 35.5 亿美元（+45%，低于财报后一致预期 39.9 亿美元，stockanalysis 12-03；财报前 Trefis 口径 39 亿美元）；FY28 非 GAAP 营业利润率 49%；WACC 12.8%；目标市盈率 18 倍。
+- 最重要催化：约 2027-03-01 发布的 Q3 FY27 财报（Trefis 预估日期，公司截至 12-04 未公布；参照：上一财年 Q3 财报后次日 2026-03-03 股价盘前下跌，见 [Yahoo Finance](https://finance.yahoo.com/news/credo-falls-10-premarket-despite-163136726.html)）。看收入能否达到 6.45–6.55 亿美元的指引、毛利率能否守住 65%，以及第三家客户占比能否超过 10%。另一个催化是 1.6T 产品从 FY27 末开始的放量。
 - 最大风险：单一客户（SpaceX）订单的节奏。AEC 正在被光互连替代（铜退光进），ZeroFlap 光模块等新品毛利率较低。
 - 结论失效条件：若 Q3 FY27 收入 ≥6.5 亿美元、毛利率 ≥66%，且最大客户占比降到 45% 以下，FY28E EPS 上修到约 9 美元，基准价值升到约 140 美元，评级上调为增持。若最大客户削减订单，或毛利率跌破 63%，转入悲观情景 64.7 美元。
 - 好公司还是好价格：技术和增速一流，ROE 20.6%，价格也便宜；但收入质量（集中度、股权激励占比）一般，所以只是合理价格。
 - 置信度：低。结论主要取决于最大客户订单的持续性。
-- 数据缺口：资本开支明细未能取得，FCF 约 4 亿美元来自第三方估算；营收拆分（AEC、光、IC）未披露。
+- 数据缺口（12-04 更新）：TTM FCF 已有来源——截至 Q1 FY27（2026-08-01）的四个季度 FCF 合计 4.386 亿美元（经营现金流 5.004 亿、资本开支 0.618 亿），来源 [stockanalysis 季度现金流量表](https://stockanalysis.com/stocks/crdo/financials/cash-flow-statement/?p=quarterly)；Q2 FY27 单季资本开支仍未取得（10-Q 未能打开）。营收拆分（AEC、光、IC）公司未披露。财报后一致预期已补齐：FY27E 收入 25.2 亿美元、EPS 6.33 美元；FY28E 收入 39.9 亿美元（+58.1%）、EPS 9.92 美元；20 位分析师平均目标价 213.1 美元（中位 204，低 125，高 310），来源 [stockanalysis 预测页](https://stockanalysis.com/stocks/crdo/forecast/)（协调者 2026-12-04 约 09:36 ET 浏览器读取，S&P Global 数据，更新于 12-03）。本报告自估 FY28E EPS 7.56 美元比一致预期低 24%，这是对客户集中和毛利率下行的有意折扣，估值方法和评级不变。
 
 **五、操作提示与跟踪要点**
 - 安全边际买入价：101 美元以下（基准价值 121.7 美元打八三折）。11-20 收盘 99.86 美元、11-25 盘中 93.28 美元，都曾到过这一区域。
 - 未来 1–2 个季度跟踪：① 最大客户占比和第三家 10% 客户；② 非 GAAP 毛利率能否守在 65% 以上；③ 光学收入（FY27 目标超过 6 亿美元）和 1.6T 放量。
-- 主要不确定性：最大客户身份来自分析师（Rosenblatt）推断，公司未确认；经营现金流数据来自 AI 生成的第三方页面，需以 10-Q 为准。
+- 主要不确定性：最大客户身份来自分析师（Rosenblatt）推断，公司未确认；经营现金流数据来自 AI 生成的第三方页面，需以 10-Q 为准（12-04 部分核对：Q1 FY27 经营现金流 0.902 亿美元由 stockanalysis 证实；Panabee 的上半年 2.43 亿美元意味着 Q2 约 1.53 亿美元，Q2 单季数字仍无第二来源）。
 
 ---
 
@@ -95,7 +95,7 @@ Credo 的收入在翻倍（Q2 FY27 同比 +101.5%），股价却比 6 月高点 
 | 应收 / 存货 | 3.859 亿 / 3.972 亿美元（2026-05-02 时为 2.334 亿 / 2.508 亿） | 2026-10-31 | 同上 |
 | 股东权益 / 总资产 | 29.8 亿 / 33.5 亿美元 | 2026-10-31 | 同上 |
 | 上半年经营现金流 | 2.43 亿美元（净利润 2.86 亿，营运资本流出 3.16 亿） | H1 FY27 | Panabee（页面声明由 AI 生成，需以 10-Q 核对） |
-| FCF | 约 4 亿美元（TTM，第三方估算） | — | Technosight；资本开支未能取得 |
+| FCF | 4.386 亿美元（TTM 至 Q1 FY27：经营现金流 5.004 亿 - 资本开支 0.618 亿） | Q2 FY26–Q1 FY27 | [stockanalysis 季度现金流量表](https://stockanalysis.com/stocks/crdo/financials/cash-flow-statement/?p=quarterly)（12-04 补齐；Q2 FY27 资本开支未取得，原 Technosight 估算约 4 亿美元） |
 | Q3 FY27 指引 | 收入 6.45–6.55 亿美元；毛利率 GAAP 62%~64% / 非 GAAP 65%~67%；营业费用 GAAP 2.04–2.09 亿 / 非 GAAP 1.00–1.05 亿美元 | — | GuruFocus |
 
 **财务质量判断**
@@ -120,7 +120,7 @@ Credo 的收入在翻倍（Q2 FY27 同比 +101.5%），股价却比 6 月高点 
 | 特定风险溢价 | +1.0% | 单一客户占收入 51% |
 | WACC | 12.81% | 无负债：5.06% + 1.5 × 4.5% + 1.0% |
 | FY27E 收入（基期） | 24.5 亿美元 | Q1 4.79 + Q2 5.402 + Q3 指引中值 6.50 + Q4E 7.808；低于管理层“增长超过 85%”（≥24.7 亿美元）的目标 |
-| 收入增速 FY28–FY37 | 45%、27%、20%、15%、11%、9%、7%、6%、5%、4% | FY28 为 35.5 亿美元，低于 Trefis 一致预期 39 亿美元，计入集中度风险 |
+| 收入增速 FY28–FY37 | 45%、27%、20%、15%、11%、9%、7%、6%、5%、4% | FY28 为 35.5 亿美元，低于财报后一致预期 39.9 亿美元（stockanalysis，12-03；原 Trefis 口径 39 亿），计入集中度风险 |
 | EBIT 率（扣除股权激励） | FY28 36%，FY29–30 38%，此后降到 34% | 当前 GAAP 营业利润率（剔除摊销）约 29.4%，随规模效应改善，但光学新品会稀释 |
 | 税率 | 13% 升至 15% | 公司非 GAAP 税率较低，长期向全球最低税率靠拢 |
 | 资本开支 / 折旧 | 收入的 3% / 2% | 物业、厂房和设备净值从 1.016 亿升至 1.535 亿美元 |
@@ -165,13 +165,13 @@ Credo 的收入在翻倍（Q2 FY27 同比 +101.5%），股价却比 6 月高点 
 |---|---|---|
 | TTM 市盈率（GAAP / 非 GAAP） | 35.8x / 23.7x | — |
 | FY27E 市盈率 | 18.1x | 6.28 美元 |
-| FY28E 市盈率（自估 / 一致预期） | 15.0x / 11.7x | 7.56 / 9.71 美元（9.71 美元为 TIKR 在财报前引用的“标准化”一致预期，财报后可能已下调） |
-| EV/EBITDA（TTM） | 22.6x | 用非 GAAP 营业利润 9.115 亿美元近似，D&A 未能取得 |
+| FY28E 市盈率（自估 / 财报后一致预期） | 15.0x / 11.4x | 7.56 / 9.92 美元（9.92 美元为 [stockanalysis 预测页](https://stockanalysis.com/stocks/crdo/forecast/)（协调者 2026-12-04 约 09:36 ET 浏览器读取，S&P Global 数据，更新于 12-03）；财报前 TIKR 口径 9.71 美元。财报后一致预期不降反升约 2%，与 BofA 上调 FY28 EPS 2% 一致） |
+| EV/EBITDA（TTM） | 21.7x | 非 GAAP 营业利润 9.115 亿美元加 D&A 0.383 亿美元（Q2 FY26–Q1 FY27 四季合计，[stockanalysis 季度现金流量表](https://stockanalysis.com/stocks/crdo/financials/cash-flow-statement/?p=quarterly)；比营业利润口径早一个季度，Q2 FY27 D&A 未取得）；原近似值 22.6x |
 | EV/销售（TTM / FY28E） | 11.1x / 5.8x | EV 206.0 亿美元 |
 | P/B | 7.2x | — |
-| P/FCF | 约 53.7x | FCF 约 4 亿美元（第三方估算） |
+| P/FCF | 49.0x | 市值 214.7 亿 ÷ TTM FCF 4.386 亿美元（至 Q1 FY27，stockanalysis；12-04 补齐，原第三方估算口径为约 53.7x） |
 
-**卖方观点（2026-12-02，财报后）**：BofA 目标价从 275 美元降到 140 美元（买入，理由是光学进展有限、铜缆增速放缓、行业估值下调，同时把 FY28/FY29 EPS 上调 2%）；JPMorgan 从 310 美元降到 250 美元（增持，称“执行力明显受到质疑”）；Stifel 从 250 美元降到 200 美元；Mizuho 从 245 美元降到 200 美元；Jefferies 从 270 美元降到 205 美元；Rosenblatt 从 235 美元降到 140 美元（中性）。MarketBeat 统计的平均目标价为 227.87 美元。我们的 121.7 美元明显低于卖方均值，原因是用了更高的折现率，并对客户集中做了 EPS 折扣。
+**卖方观点（2026-12-02，财报后）**：BofA 目标价从 275 美元降到 140 美元（买入，理由是光学进展有限、铜缆增速放缓、行业估值下调，同时把 FY28/FY29 EPS 上调 2%）；JPMorgan 从 310 美元降到 250 美元（增持，称“执行力明显受到质疑”）；Stifel 从 250 美元降到 200 美元；Mizuho 从 245 美元降到 200 美元；Jefferies 从 270 美元降到 205 美元；Rosenblatt 从 235 美元降到 140 美元（中性）。MarketBeat 统计的平均目标价为 227.87 美元。**12-04 补充核对（[TipRanks](https://www.tipranks.com/stocks/crdo/forecast)，12-02 收盘口径）**：12-01/12-02 共 11 家调整，全部维持买入——Jefferies 270→205、Stifel 250→200、JPMorgan 310→250、Susquehanna 250→170、Mizuho 245→200、高盛 285→180、TD Cowen 175→125、Craig-Hallum 300→225、Roth 300→200、Barclays 300、BofA 140；11 位分析师平均目标价 199.55 美元（高 300 / 低 125），评级“强力买入”。Rosenblatt 降到 140 美元并给中性一事，TipRanks 未列出（其最近一条为 09-02 持有、215→235 美元），目前只有 Stocktwits 单一来源。我们的 121.7 美元明显低于卖方均值，原因是用了更高的折现率，并对客户集中做了 EPS 折扣。
 
 **与自身历史比较**：Technosight 称 P/E 从 82.3 倍压缩到 31.4 倍（TTM）；TIKR 称三年平均远期市盈率约 61 倍，目前约 16.5 倍。这次下跌是倍数压缩造成的，盈利仍在上升。
 
@@ -221,7 +221,7 @@ Credo 的收入在翻倍（Q2 FY27 同比 +101.5%），股价却比 6 月高点 
 | +10% | 99.8 | 124.7 | 149.6 | 174.6 | 199.5 |
 | +20% | 108.8 | 136.0 | 163.2 | 190.4 | 217.6 |
 
-**结论**：最敏感的是 FY28 EPS（受客户订单和毛利率影响）和目标倍数。如果一致预期 9.71 美元兑现，按 18 倍计算市盈率法价值为 174.8 美元，加权约 145 美元。最脆弱的假设是最大客户的订单节奏。
+**结论**：最敏感的是 FY28 EPS（受客户订单和毛利率影响）和目标倍数。如果财报后一致预期 9.92 美元兑现（12-04 更新，原用 9.71 美元），按 18 倍计算市盈率法价值为 178.6 美元，加权约 147 美元（较现价 +29.5%，会进入买入档；本报告因客户集中折扣不采用一致预期，维持持有）。最脆弱的假设是最大客户的订单节奏。
 
 ## 11. 风险因素
 
@@ -262,16 +262,18 @@ Credo 的收入在翻倍（Q2 FY27 同比 +101.5%），股价却比 6 月高点 
 | 数据 | 来源 | 日期 |
 |---|---|---|
 | 12-03 收盘价 113.55 美元；12-01 至 12-03 逐日收盘价；市值 214.7 亿美元 | [MarketScreener](https://www.marketscreener.com/quote/stock/CREDO-TECHNOLOGY-GROUP-HO-132401547/quotes/)；[Tickeron](https://tickeron.com/blogs/why-is-credo-technology-group-holding-crdo-stock-down-7-75-today-52408/)（侧栏 12-03 收盘价 113.55 美元，+0.47%） | 2026-12-03 |
-| 12-02 收盘价：MarketScreener 为 113.02 美元，Trefis 为 112.05 美元 | 两个来源存在冲突，本报告不使用 12-02 价格做计算 | — |
+| 12-02 收盘价：MarketScreener 为 113.02 美元，Trefis 为 112.05 美元 | 12-04 核对：[TipRanks](https://www.tipranks.com/stocks/crdo/forecast) 显示 12-02 收盘 113.02 美元（-4.00 美元，-3.42%），与 MarketScreener 一致，以 113.02 美元为准；本报告计算仍不使用 12-02 价格 | 2026-12-02 |
 | Q2 FY27 财务与 Q3 指引 | [GuruFocus](https://www.gurufocus.com/news/9233426/credo-technology-crdo-q2-fy2027-earnings-revenue-of-5402m-beats-estimates-nongaap-eps-of-136-tops-086-forecast) | 2026-12-01 |
 | 客户集中、经营现金流 | [Panabee](https://www.panabee.com/news/credo-earnings-q2-2027)（页面声明由 AI 生成） | 2026-12 |
 | Q1 FY27 | [SEC 8-K Ex.99.1](https://www.sec.gov/Archives/edgar/data/0001807794/000162828026059795/credoq12027ex-991.htm) | 2026-09 |
 | FY26 及 Q3、Q4 FY26 | [公司 FY26 新闻稿](https://s205.q4cdn.com/511065572/files/doc_news/Credo-Technology-Group-Holding-Ltd-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Financial-Results-2026.pdf) | 2026-06 |
 | 卖方目标价下调、SpaceX 占 51% | [Stocktwits](https://stocktwits.com/news-articles/markets/equity/crdo-stock-gets-price-target-cuts-jp-morgan-execution-is-now-clearly-in-question/cN5Tk2JR9pj)、[MarketBeat](https://www.marketbeat.com/instant-alerts/analyst-credo-technology-group-nasdaq-crdo-price-target-cut-to-25000-by-analysts-at-jpmorgan-chase-co-2026-12-02/)、[GuruFocus](https://www.gurufocus.com/news/9235112/crdo-price-target-cut-by-b-of-a-securities-to-140-from-275) | 2026-12-02 |
 | 毛利率长期模型、FCF 估算、1.6T 时间点 | [Technosight](https://technosight.substack.com/p/credo-crdo-q2-revenue-doubles-the) | 2026-12 |
-| FY27 目标、FY28 一致预期 EPS 9.71 美元 | [TIKR](https://www.tikr.com/blog/credo-is-still-down-16-in-2026-will-its-dec-1-report-mark-the-bottom) | 2026-12-01（财报前） |
+| 财报后一致预期（FY27E 25.2 亿 / 6.33 美元；FY28E 39.9 亿 / 9.92 美元；平均目标价 213.1 美元） | [stockanalysis 预测页](https://stockanalysis.com/stocks/crdo/forecast/)（协调者 2026-12-04 约 09:36 ET 浏览器读取，S&P Global 数据，更新于 12-03） | 2026-12-03 更新 |
+| 财报后目标价逐家记录（11 家，均值 199.55 美元） | [TipRanks](https://www.tipranks.com/stocks/crdo/forecast) | 2026-12-02 收盘口径 |
+| FY27 目标、FY28 一致预期 EPS 9.71 美元（财报前） | [TIKR](https://www.tikr.com/blog/credo-is-still-down-16-in-2026-will-its-dec-1-report-mark-the-bottom) | 2026-12-01（财报前） |
 | 一致预期收入（FY27 25 亿、FY28 39 亿美元）、下次财报约 2027-03-01 | [Trefis](https://www.trefis.com/data/companies/CRDO?from=home_movers) | 2026-12-02 |
 | DustPhotonics 收购 | [Nasdaq（Zacks）](https://www.nasdaq.com/articles/crdo-rises-its-750m-dustphotonics-deal-silicon-photonics)、[完成公告](https://www.nasdaq.com/press-release/credo-completes-acquisition-dustphotonics-2026-05-28) | 2026-04、2026-05 |
 | 宏观利率 | [The Weekend Spread](https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026) | 2026-12-03 |
 
-**未能取得的数据**：资本开支和准确 FCF；按产品划分的收入；财报后的 FY28 一致预期 EPS（9.71 美元为财报前口径）；D&A；DustPhotonics 准确对价（另有报道提到 8.75 亿美元，口径未核实）。
+**未能取得的数据（12-04 更新）**：已补齐 TTM FCF、资本开支和 D&A（截至 Q1 FY27，stockanalysis）、财报后目标价（TipRanks）。财报后 FY28 一致预期已由协调者浏览器读取 stockanalysis 补齐（EPS 9.92 美元）。仍未取得：Q2 FY27 单季资本开支和 D&A（10-Q 未能打开）；按产品划分的收入（公司未披露）；客户 A 是否为 SpaceX（公司未确认，仅 Rosenblatt 推断）；DustPhotonics 准确对价（7.5 亿与 8.75 亿美元两种说法，本轮搜索额度用完，未能查证）。

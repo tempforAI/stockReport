@@ -11,6 +11,13 @@
 
 > 重要提示：293.40 美元取自 GuruFocus 12-04 文章所列价格（视为 12-03 收盘价）。MarketBeat 显示 12-02 收盘约 291.34 美元，12-03 盘中 300.11 美元，两者相符。12-03 收盘后 OpenAI 收入低于目标的报道引发 12-04 AI 板块下跌，本报告价格未反映这一冲击。FQ4 FY26 财报将于 2026-12-10 盘前发布。
 
+> **2026-12-04 待确认项补齐（下午更新）**
+> - **12-03 收盘价已交叉核对**：Google Finance CIEN:NYSE 页面显示 “Closed: Dec 3, 4:00:02 PM GMT-5” 收于 **293.40 美元**（[Google Finance](https://www.google.com/finance/quote/CIEN:NYSE?authuser=0)，12-04 约 14:40 UTC 读取），与 GuruFocus 一致，置信度由“中”升为“高”。
+> - **12-04 盘前参考价**：同一页面显示盘前 **278.30 美元（−15.10 美元，−5.15%）**，页面未标注具体时刻（读取时约美东 09:40 前后）；仅作参考，12-04 收盘价尚未产生，估值仍按 293.40 美元。按 278.30 美元，基准目标价 283 美元对应空间约 **+1.7%**，仍为“合理/持有”。
+> - **财报日期已确认**：公司公告（[Finviz 转 Ciena 新闻稿，11-12 09:00](https://finviz.com/news/421814/ciena-announces-reporting-date-and-web-broadcast-for-fiscal-fourth-quarter-and-year-end-2026-results)）确认 **2026-12-10（周四）美股开盘前**发布 FQ4 FY26 及全年业绩，**美东 8:30** 网络直播；stockanalysis 页面（11-21 抓取）也列 12-10。
+> - **券商目标价**：Evercore ISI 目标价 550 → 375 美元、维持“跑赢大盘”，TD Cowen 400 → 375 美元、维持买入（[Trading-Treff，11-25](https://trading-treff.de/trading/ciena-aktie-evercore-zieht-das-ziel-auf-375-runter)，称 Evercore 调整在 11-24、TD Cowen 在 11-16）。**来源冲突**：Finanztrends（[09-06](https://www.finanztrends.de/news/ciena-aktie-sieben-analysten-kuerzen-kursziele/)）称 Evercore 550 → 375 美元发生在 9-04（同批还有 UBS 508→394、B. Riley 413→347、TD Cowen 575→400、摩根士丹利 490→425、巴克莱 607→475、摩根大通 635→605，Raymond James 530→600）；两家均为二手德文网站，无法确定 Evercore 调整日期。一致目标价：stockanalysis 511.74 美元（21 位分析师“买入”，11-21 抓取）、Investing.com 497.20 美元（19 位，页面数据停留在 9 月）——均明显滞后于股价，不用于估值。
+> - **一致预期 EPS 冲突（TIKR 11.86 vs MarketBeat 10.39 美元）**：本次未能取得第三个来源（Investing.com 一致预期页只显示评级和目标价；WebSearch 额度用尽），仍以自估值为准，列入“需浏览器查证”。
+
 一、一句话结论
 Ciena 是 AI 数据中心互联（DCI）和相干光传输的系统龙头，订单能见度在本板块最高；但现价已对应 FY27 一致预期 EPS 的 24.7 倍，基准目标价 283 美元，较现价 −3.5%，评级“持有”。12-10 财报前不宜追高，回落到 228 美元以下才有安全边际。
 
@@ -48,7 +55,7 @@ Ciena 是 AI 数据中心互联（DCI）和相干光传输的系统龙头，订�
 |---|---|
 | 股票代码 | CIEN（NYSE，美国） |
 | 公司名称 | Ciena Corporation（西恩纳） |
-| 当前股价 | 293.40 美元（2026-12-03 收盘） |
+| 当前股价 | 293.40 美元（2026-12-03 收盘；GuruFocus 与 Google Finance 一致） |
 | 市值 | 约 416.3 亿美元（1.419 亿股）；EV 约 420.2 亿美元 |
 | 主估值方法 | 前瞻 P/E（FY28E，即 12 个月后的 NTM） |
 | 辅助估值方法 | 三阶段 FCFF DCF；EV/EBITDA 与同业对比 |
@@ -213,4 +220,4 @@ Ciena 是 AI 数据中心互联（DCI）和相干光传输的系统龙头，订�
 | OpenAI 报道、期货 | Yahoo Finance | 2026-12-04 | — |
 | 美国无风险利率 5.06% | The Weekend Spread（12-03 收盘 10 年期 5.059%）；Federal Reserve H.15、FRED DGS10（12-01 5.06%，12-02 5.07%） | 2026-12-03/04 | 12-03 官方值截至 12-04 尚未发布；取 5.06%（原报告用 4.6%） |
 
-未能取得的数据及处理：单季 OCF/FCF（用前九个月数据年化）；12-04 收盘价（尚未收盘）；一致预期冲突（并列披露，以自估值为准）。
+未能取得的数据及处理：单季 OCF/FCF（用前九个月数据年化；12-04 未补到，需 SEC 10-K 发布后核对，预计随 12-10 财报）；12-04 收盘价（尚未收盘；盘前参考 278.30 美元，Google Finance）；一致预期冲突（并列披露，以自估值为准；12-04 未能找到第三个来源）。
